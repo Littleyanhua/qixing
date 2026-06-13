@@ -4,9 +4,8 @@
   "private": true,
   "description": "川藏线 G318 骑行社区网站 - 进藏骑行规划与社交平台",
   "scripts": {
-    "dev": "http-server . -p 8080",
-    "build": "echo 'Static site - no build step required'",
-    "start": "http-server . -p 8080 --cors"
+    "build": "echo 'Build step skipped'",
+    "start": "http-server . -p $PORT --cors"
   },
   "dependencies": {
     "http-server": "^14.1.0"
